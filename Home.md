@@ -1,7 +1,5 @@
 Welcome to the ReoRite wiki!
 
-Welcome to the ReoRite wiki!
-
 # 📖 Reo Rite – Frequently asked questions
 
 ---
