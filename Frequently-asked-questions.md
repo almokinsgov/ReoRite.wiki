@@ -1,10 +1,10 @@
 Welcome to the ReoRite wiki!
 
-# 📖 Reo Rite – Frequently Asked Questions
+# 📖 Reo Rite – Frequently asked questions
 
 ---
 
-## 🧠 General Questions (For Non-Technical Users)
+## 🧠 General questions (For non-technical users)
 
 ### ❓ What is Reo Rite?
 **Reo Rite** is a pronunciation and segmentation framework that helps computers pronounce Te Reo Māori more accurately. It’s designed to support respectful, natural-sounding speech in automated systems like text-to-speech engines, maps, and chatbots.
@@ -96,5 +96,5 @@ It is not a system to be exploited—but a taonga to be nurtured. Commercial or 
 ---
 
 🧵 Want to learn more?  
-Read the full paper → [Reo Rite – A Modular Phonotactic Segmentation Framework for Te Reo Māori](https://reorite.nz)
+Read the full paper → [Reo Rite – A Modular Phonotactic Segmentation Framework for Te Reo Māori](https://drive.google.com/drive/folders/1eWqhweSHGdlaSAIIxqr0xQ9kK-32VJzN)
 
