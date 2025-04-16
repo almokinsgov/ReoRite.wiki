@@ -82,7 +82,7 @@ For commercial applications, a **separate partnership agreement** is required.
 ### ❓ How do I contribute or raise an issue?
 - 💬 Feedback is welcomed from developers, linguists, and whānau
 - 🛠️ You can contribute via [GitHub Issues](../../issues) or submit a pull request
-- 📧 For deeper collaboration, contact: [email@example.com]
+- 📧 For deeper collaboration, contact: [amorangim@hotmail.com]
 
 ---
 
