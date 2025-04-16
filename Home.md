@@ -1,5 +1,9 @@
 Welcome to the ReoRite wiki!
 
+# Website address
+
+Reo Rite website [Reo Rite](https://reorite.nz)
+
 # 📖 Reo Rite – Frequently asked questions
 
 ---
