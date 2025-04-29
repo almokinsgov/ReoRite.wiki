@@ -42,7 +42,7 @@ We also include:
 - IPA pronunciation
 - English sound approximations
 - Audio playback (coming soon)
-——-
+---
 ## 🌱 Part of a Bigger Vision
 
 This framework is part of **Reo Rite** — a kaupapa Māori project to embed pronunciation integrity into digital tools and AI. It’s grounded in **whakapapa**, guided by **iwi**, and designed to uphold the **mana** of *Te Reo Māori* in modern technology.
